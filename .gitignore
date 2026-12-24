@@ -1,0 +1,15 @@
+/out/
+/build/
+**/__pycache__/
+*.pyc
+*.exr
+*.ppm
+*.mp4
+*.bin
+*.jpg
+*.png
+*.wav
+*.mp3
+*.part
+.env*
+audio/foley/
